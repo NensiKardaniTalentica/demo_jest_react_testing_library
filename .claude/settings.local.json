@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-react-app:*)",
+      "Bash(npm install:*)",
+      "Bash(npm start:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(mv index.js index.tsx)",
+      "Bash(mv App.js App.tsx)",
+      "Bash(mv store/authSlice.js store/authSlice.ts)",
+      "Bash(mv store/store.js store/store.ts)",
+      "Bash(mv components/Login.js components/Login.tsx)",
+      "Bash(npx tsc:*)",
+      "Bash(npx jest:*)",
+      "Bash(cat jest.config.*)",
+      "Bash(npm list:*)",
+      "Bash(npm run:*)",
+      "Bash(ls:*)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('exports:', json.dumps\\(d.get\\('exports',{}\\), indent=2\\)\\); print\\('main:', d.get\\('main'\\)\\); print\\('module:', d.get\\('module'\\)\\)\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('main:', d.get\\('main'\\)\\); print\\('module:', d.get\\('module'\\)\\); print\\('browser:', d.get\\('browser'\\)\\)\")",
+      "Bash(npm test:*)",
+      "Bash(npx vitest:*)",
+      "Bash(tee /tmp/vitest_out.txt)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(NODE_OPTIONS=\"--max-old-space-size=512\" npx vitest:*)",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/@testing-library/user-event/package.json'\\).version\\)\")",
+      "Bash(pkill -f vitest)",
+      "Bash(echo \"DONE:$?\")",
+      "Bash(python3 -m json.tool)"
+    ]
+  }
+}
